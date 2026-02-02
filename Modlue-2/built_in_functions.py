@@ -1,0 +1,8 @@
+# highest = max(100,20,1000,5,12,1002)
+highest = max([100,20,1000,5,12,1002])
+smallest = min([100,20,1000,5,12,1002])
+print(highest, smallest)
+count = len([1,2,3,4,5])
+print(count)
+total = sum([1,2,3,4,5])
+print(total)
